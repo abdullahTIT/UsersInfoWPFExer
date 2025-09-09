@@ -1,0 +1,20 @@
+﻿<Window x:Class="UsersInfo.Views.AddUser"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:UsersInfo.Views"
+        mc:Ignorable="d"
+        Title="AddUser" Height="450" Width="800">
+    <Grid>
+        <StackPanel Margin="15">
+            <Label Content="Full Name"/>
+            <TextBox x:Name="txbxFullName" Text="{Binding FullName}" TextWrapping="Wrap" FontSize="14" HorizontalAlignment="Left" Width="100"/>
+            <Label Content="Email"/>
+            <TextBox x:Name="txbxEmail" Text="{Binding Email}" TextWrapping="Wrap" FontSize="14" HorizontalAlignment="Left" Width="100"/>
+            <Label Content="Phone "/>
+            <TextBox x:Name="txbxPhone" Text="{Binding PhoneNumber}" TextWrapping="Wrap" FontSize="14" HorizontalAlignment="Left" Width="100" />
+            <Button x:Name="btnSave" Content="Save" Command="{Binding SaveCommand}"/>
+        </StackPanel>
+    </Grid>
+</Window>
